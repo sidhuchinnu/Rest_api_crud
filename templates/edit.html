@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <center>
+        <h1> Edit Employee</h1>
+        <form method="post" action="{% url 'employee_list' %}" id="edit">
+            {% csrf_token %}
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="position">Position:</label><br>
+            <input type="text" id="position" name="position" required><br><br>
+
+            <label for="salary">Salary:</label><br>
+            <input type="number" id="salary" name="salary" step="0.01" required><br><br>
+
+            <input type="submit" value="Update">
+
+    </center>
+</body>
+</html>
